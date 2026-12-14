@@ -7,6 +7,26 @@
 .hero-art .art-caption{z-index:3;background:linear-gradient(transparent,rgba(0,0,0,.75));left:0;right:0;padding:28px 18px 17px;color:#fff}
 .about-photo{background:#171717;overflow:hidden}
 .about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.art-caption{
+  left:0;
+  right:0;
+  bottom:0;
+  min-height:58px;
+  align-items:center;
+  padding:18px 20px 14px;
+  border-top:1px solid rgba(255,255,255,.12);
+  background:linear-gradient(180deg,rgba(0,0,0,.12),rgba(0,0,0,.88));
+  color:#f8f8f6;
+  font-size:9px;
+  line-height:1.2;
+}
+
+@media(min-width:761px){
+  .art-caption{
+    min-height:64px;
+  }
+}
+
 .courses{max-width:490px;margin-top:30px;border-top:1px solid #454545}
 .courses h3{margin:18px 0 8px;color:#f8f8f6;font-size:9px;letter-spacing:.15em}
 .courses ul{list-style:none;margin:0;padding:0}
@@ -14,3 +34,102 @@
 .courses li strong{color:#f8f8f6;font-weight:bold}
 .courses li span{max-width:210px;color:#aaa;text-align:right}
 @media(max-width:760px){.courses li{flex-direction:column;gap:3px}.courses li span{max-width:none;text-align:left}}
+
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  backdrop-filter:blur(14px);
+  transition:box-shadow .2s,background-color .2s;
+}
+
+.site-header.is-scrolled{
+  box-shadow:0 8px 28px rgba(0,0,0,.22);
+  background:rgba(8,8,8,.96);
+}
+
+.site-header nav a{
+  position:relative;
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+}
+
+.site-header nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:8px;
+  height:2px;
+  background:var(--red);
+  transform:scaleX(0);
+  transition:transform .2s;
+}
+
+.site-header nav a.is-active,
+.site-header nav a:hover{
+  color:var(--paper);
+}
+
+.site-header nav a.is-active::after{
+  transform:scaleX(1);
+}
+
+.button{
+  min-height:56px;
+}
+
+.audience-option,
+.faq summary{
+  -webkit-tap-highlight-color:transparent;
+}
+
+@media(max-width:760px){
+  html{
+    scroll-padding-top:76px;
+  }
+
+  .site-header{
+    height:64px;
+    align-items:center;
+    padding-top:0;
+  }
+
+  .site-header nav{
+    display:none;
+  }
+
+  .header-link{
+    min-height:44px;
+    display:inline-flex;
+    align-items:center;
+    padding:0 10px;
+    border:1px solid rgba(255,255,255,.16);
+    font-size:8px;
+  }
+
+  .hero{
+    padding-top:48px;
+  }
+
+  .hero h1{
+    font-size:clamp(52px,13vw,78px);
+  }
+
+  .hero-bottom{
+    bottom:18px;
+  }
+
+  .art-caption{
+    min-height:52px;
+    padding:14px 14px 12px;
+    font-size:7px;
+    letter-spacing:.1em;
+  }
+
+  .audience-option{
+    min-height:112px;
+  }
+
+}
