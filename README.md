@@ -18,7 +18,7 @@ Abra `index.html` no navegador. Para um servidor local, use a extensão Live Ser
 
 1. **WhatsApp:** em `js/script.js`, substitua `WHATSAPP_NUMBER_TO_REPLACE` por número internacional composto apenas por dígitos (55 + DDD + número). O formato e o link são validados no script; enquanto o valor for placeholder, os CTAs não abrem links inválidos e exibem um aviso.
 2. **Fotos:** adicione fotos reais autorizadas em `assets/images/` e substitua os dois espaços gráficos em `index.html` (`.hero-art` e `.about-visual`) por `<img>` com `alt` descritivo, dimensões explícitas e arquivo otimizado. Não use imagens de pessoas fictícias.
-3. **Sobre e credenciais:** a página informa que a conclusão do bacharelado em Educação Física está prevista para 17/12/2026 e que ainda falta a defesa do TCC. Também informa três anos de estágio durante a formação, sem tratar esse período como atuação profissional como personal trainer. Atualize o status após a defesa. Só acrescente cursos ou CREF depois de confirmar os dados.
+3. **Sobre e credenciais:** a página informa que a conclusão do bacharelado em Educação Física está prevista para 17/12/2026 e que ainda falta a defesa do TCC. Também informa três anos de estágio durante a formação, sem tratar esse período como atuação profissional como personal trainer. Atualize o status após a defesa. Os cursos informados estão publicados na seção “Sobre”; confirme a situação do CREF antes de acrescentar essa credencial.
 4. **Depoimentos:** a seção `#depoimentos` está oculta. Para ativá-la, inclua três depoimentos autênticos com autorização de publicação (incluindo autorização para nome/foto quando usados), remova `hidden` e `aria-hidden="true"`, e estilize os itens em `css/style.css`. Não publique texto demonstrativo.
 5. Revise a copy conceitual com Victor e confirme todos os detalhes profissionais e operacionais antes de publicar. Não há preços, horários ou duração de sessão na página.
 
@@ -38,7 +38,7 @@ Edite diretamente as seções em `index.html`. As cores, fontes, larguras e espa
 - Número de WhatsApp validado.
 - Fotos reais de Victor com autorização e texto alternativo.
 - Revisão final da copy conceitual.
-- Atualizar a formação após a defesa do TCC e confirmar os dados do CREF e de cursos, caso essas informações sejam publicadas.
+- Atualizar a formação após a defesa do TCC e confirmar os dados do CREF, caso essa informação seja publicada.
 - Três depoimentos reais e autorizados, se a seção for ativada.
 - Confirmação de detalhes operacionais que se queira acrescentar.
 

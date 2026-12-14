@@ -1,6 +1,6 @@
 ﻿// Configure with the international number only: country code + number, digits only.
 // Example format: 55 + area code + mobile number. Do not include +, spaces or punctuation.
-const WHATSAPP_NUMBER = "WHATSAPP_NUMBER_TO_REPLACE";
+const WHATSAPP_NUMBER = "5579998783306";
 const WHATSAPP_MESSAGE = "Olá, Victor! Encontrei seu site e gostaria de saber mais sobre o acompanhamento presencial, disponibilidade e valores.";
 
 const whatsappLinks = document.querySelectorAll(".whatsapp-link");
