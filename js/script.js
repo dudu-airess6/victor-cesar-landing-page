@@ -1,7 +1,7 @@
 ﻿// Configure with the international number only: country code + number, digits only.
 // Example format: 55 + area code + mobile number. Do not include +, spaces or punctuation.
 const WHATSAPP_NUMBER = "5579998783306";
-const WHATSAPP_MESSAGE = "Olá, Victor! Encontrei seu site e gostaria de saber mais sobre o acompanhamento presencial, disponibilidade e valores.";
+const DEFAULT_WHATSAPP_MESSAGE = "Olá, Victor! Encontrei seu site e gostaria de saber mais sobre o acompanhamento presencial.";
 
 const whatsappLinks = document.querySelectorAll(".whatsapp-link");
 const notice = document.querySelector(".notice");
@@ -9,6 +9,10 @@ let noticeTimer;
 
 const header = document.querySelector(".site-header");
 const navLinks = [...document.querySelectorAll(".site-header nav a")];
+const mobileMenu = document.querySelector("#mobile-navigation");
+const mobileMenuToggle = document.querySelector(".mobile-menu-toggle");
+const mobileMenuClose = document.querySelector(".mobile-menu-close");
+const mobileMenuLinks = mobileMenu.querySelectorAll("a");
 const observedSections = navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
@@ -19,6 +23,33 @@ const updateHeader = () => {
 
 updateHeader();
 window.addEventListener("scroll", updateHeader, { passive: true });
+
+mobileMenuToggle.addEventListener("click", () => {
+  mobileMenu.showModal();
+  mobileMenuToggle.setAttribute("aria-expanded", "true");
+  document.body.classList.add("menu-open");
+  mobileMenuClose.focus();
+});
+
+mobileMenuClose.addEventListener("click", () => mobileMenu.close());
+mobileMenu.addEventListener("click", (event) => {
+  const bounds = mobileMenu.getBoundingClientRect();
+  const clickedOutside = event.clientX < bounds.left || event.clientX > bounds.right ||
+    event.clientY < bounds.top || event.clientY > bounds.bottom;
+  if (clickedOutside) mobileMenu.close();
+});
+mobileMenu.addEventListener("close", () => {
+  mobileMenuToggle.setAttribute("aria-expanded", "false");
+  document.body.classList.remove("menu-open");
+  mobileMenuToggle.focus();
+});
+mobileMenuLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    const target = link.hash ? document.querySelector(link.hash) : null;
+    mobileMenu.close();
+    if (target) requestAnimationFrame(() => target.focus({ preventScroll: true }));
+  });
+});
 
 if ("IntersectionObserver" in window && observedSections.length) {
   const observer = new IntersectionObserver((entries) => {
@@ -50,7 +81,8 @@ function showSetupNotice() {
 const isConfigured = /^\d{12,13}$/.test(WHATSAPP_NUMBER);
 whatsappLinks.forEach((link) => {
   if (isConfigured) {
-    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+    const message = link.dataset.message || DEFAULT_WHATSAPP_MESSAGE;
+    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.removeAttribute("aria-disabled");

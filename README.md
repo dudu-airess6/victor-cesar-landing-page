@@ -4,11 +4,11 @@ Landing page estática para apresentar a proposta de acompanhamento presencial d
 
 ## Estrutura
 
-- `index.html` — conteúdo, metadados e oito seções da página.
+- `index.html` — conteúdo, metadados, oito seções e sprite SVG local de ícones no padrão da landing da bicicletaria.
 - `css/style.css` — identidade visual, layout mobile-first, estados de foco e responsividade.
-- `js/script.js` — configuração e ativação progressiva dos links do WhatsApp.
-- `assets/images/` — fotografias reais otimizadas a adicionar.
-- `assets/icons/` e `assets/fonts/` — reservados para arquivos locais, se fornecidos.
+- `js/script.js` — menu lateral para celular, atalhos de navegação e links do WhatsApp com mensagens contextuais.
+- `assets/images/` — fotografias de Victor usadas na página.
+- `assets/fonts/` — reservado para fontes locais, se fornecidas. Os ícones são SVGs locais reutilizáveis e não exigem biblioteca externa.
 
 ## Executar localmente
 
@@ -16,8 +16,8 @@ Abra `index.html` no navegador. Para um servidor local, use a extensão Live Ser
 
 ## Antes de publicar
 
-1. **WhatsApp:** em `js/script.js`, substitua `WHATSAPP_NUMBER_TO_REPLACE` por número internacional composto apenas por dígitos (55 + DDD + número). O formato e o link são validados no script; enquanto o valor for placeholder, os CTAs não abrem links inválidos e exibem um aviso.
-2. **Fotos:** adicione fotos reais autorizadas em `assets/images/` e substitua os dois espaços gráficos em `index.html` (`.hero-art` e `.about-visual`) por `<img>` com `alt` descritivo, dimensões explícitas e arquivo otimizado. Não use imagens de pessoas fictícias.
+1. **WhatsApp:** o número internacional de Victor está configurado em `js/script.js`. Os botões passam mensagens pré-preenchidas diferentes conforme o ponto de entrada; confirme o texto e o número antes de publicar.
+2. **Fotos:** as fotos atuais estão em `assets/images/` e são usadas em `index.html` com texto alternativo, dimensões explícitas e carregamento otimizado para a imagem secundária. Confirme autorização de uso e mantenha os arquivos atualizados.
 3. **Sobre e credenciais:** a página informa que a conclusão do bacharelado em Educação Física está prevista para 17/12/2026 e que ainda falta a defesa do TCC. Também informa três anos de estágio durante a formação, sem tratar esse período como atuação profissional como personal trainer. Atualize o status após a defesa. Os cursos informados estão publicados na seção “Sobre”; confirme a situação do CREF antes de acrescentar essa credencial.
 4. **Depoimentos:** a seção `#depoimentos` está oculta. Para ativá-la, inclua três depoimentos autênticos com autorização de publicação (incluindo autorização para nome/foto quando usados), remova `hidden` e `aria-hidden="true"`, e estilize os itens em `css/style.css`. Não publique texto demonstrativo.
 5. Revise a copy conceitual com Victor e confirme todos os detalhes profissionais e operacionais antes de publicar. Não há preços, horários ou duração de sessão na página.
@@ -42,5 +42,5 @@ Edite diretamente as seções em `index.html`. As cores, fontes, larguras e espa
 - Três depoimentos reais e autorizados, se a seção for ativada.
 - Confirmação de detalhes operacionais que se queira acrescentar.
 
-A página não deve ser considerada pronta para produção enquanto os dados essenciais, em especial WhatsApp e imagens, não forem substituídos e validados.
+A página ainda precisa de revisão final das informações profissionais e operacionais antes da publicação.
 

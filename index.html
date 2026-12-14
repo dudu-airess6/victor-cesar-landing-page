@@ -14,13 +14,42 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
+  <svg class="icon-library" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+    <symbol id="icon-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-settings-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17H5M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <a class="wordmark" href="#inicio" aria-label="Victor Cesar, início">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a>
-    <nav aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a><a href="#metodo">Método</a><a href="#presencial">Acompanhamento</a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#publico">Para você</a><a href="#sobre">Sobre</a><a href="#metodo">Método</a><a href="#presencial">Acompanhamento</a><a href="#faq">Dúvidas</a>
     </nav>
-    <a class="header-link" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    <a class="header-link whatsapp-link" data-message="Olá, Victor! Encontrei seu site e quero conversar sobre o acompanhamento presencial." href="#contato">Vamos conversar <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+    <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-navigation" aria-expanded="false">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-menu"></use></svg>
+    </button>
+    <dialog class="mobile-menu" id="mobile-navigation" aria-labelledby="mobile-menu-title">
+      <div class="mobile-menu-heading">
+        <span id="mobile-menu-title">NAVEGAÇÃO</span>
+        <button class="mobile-menu-close" type="button" aria-label="Fechar menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-x"></use></svg></button>
+      </div>
+      <nav aria-label="Atalhos para as seções">
+        <a href="#publico">Para você <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        <a href="#sobre">Sobre Victor <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        <a href="#metodo">Método <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        <a href="#presencial">Acompanhamento <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        <a href="#faq">Dúvidas frequentes <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+      </nav>
+      <a class="button button-primary mobile-menu-cta whatsapp-link" data-message="Olá, Victor! Encontrei seu site e quero conversar sobre o acompanhamento presencial." href="#contato">Falar com Victor no WhatsApp <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+    </dialog>
   </header>
 
   <main id="conteudo">
@@ -28,26 +57,26 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Acompanhamento presencial <b>•</b> Estância—SE</p>
         <h1 id="hero-title">TREINO COM<br>PROPÓSITO.<br><span>EVOLUÇÃO COM</span><br><em>CIÊNCIA.</em></h1>
-        <p class="hero-intro">Um treinamento pensado para você: com decisões fundamentadas, atenção à sua individualidade e orientação em cada etapa.</p>
-        <a class="button button-primary whatsapp-link is-disabled" href="#contato" aria-disabled="true">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
+        <p class="hero-intro">Um plano construído a partir dos seus objetivos, da sua rotina e do seu ponto de partida.</p>
+        <a class="button button-primary whatsapp-link" data-message="Olá, Victor! Encontrei seu site e gostaria de consultar a disponibilidade para o acompanhamento presencial." href="#contato">Consultar disponibilidade <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
         <p class="microcopy">Valores e disponibilidade, direto com Victor.</p>
       </div>
       <div class="hero-art" aria-label="Retrato de Victor Cesar">
         <div class="art-frame">
           <span class="art-index">01 / PRESENÇA</span>
           <img src="assets/images/victor-hero.jpg" alt="Victor Cesar correndo ao ar livre" width="1066" height="1600">
-          <div class="art-caption"><span>VICTOR CESAR</span><span>ESTÂNCIA · SERGIPE</span></div>
         </div>
+        <div class="art-caption"><span>VICTOR CESAR</span><span>ESTÂNCIA · SERGIPE</span></div>
       </div>
-      <div class="hero-bottom"><span>CIÊNCIA APLICADA AO TREINAMENTO</span><a href="#publico">DESCUBRA A PROPOSTA <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-bottom"><span>CIÊNCIA APLICADA AO TREINAMENTO</span><a href="#publico">DESCUBRA A PROPOSTA <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a></div>
     </section>
 
     <section class="audience section-light" id="publico" aria-labelledby="audience-title">
       <div class="section-kicker"><span>01 — PARA VOCÊ</span><span>DO SEU MOMENTO, EM DIANTE</span></div>
       <h2 id="audience-title" class="audience-title">CADA PESSOA COMEÇA<br><span>DE UM PONTO.</span></h2>
       <div class="audience-options">
-        <a href="#metodo" class="audience-option"><span class="option-number">A</span><span>Já treino e<br><strong>quero evoluir.</strong></span><span class="option-arrow" aria-hidden="true">↗</span></a>
-        <a href="#metodo" class="audience-option"><span class="option-number">B</span><span>Quero começar<br><strong>com acompanhamento.</strong></span><span class="option-arrow" aria-hidden="true">↗</span></a>
+        <a href="#metodo" class="audience-option"><span class="option-number">A</span><span>Já treino e<br><strong>quero evoluir.</strong></span><svg class="icon option-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        <a href="#metodo" class="audience-option"><span class="option-number">B</span><span>Quero começar<br><strong>com acompanhamento.</strong></span><svg class="icon option-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
       </div>
     </section>
 
@@ -58,10 +87,10 @@
       </div>
       <div class="about-copy">
         <p class="eyebrow">02 — SOBRE VICTOR</p>
-        <h2 id="about-title">CIÊNCIA QUE<br>FAZ SENTIDO<br><em>NA PRÁTICA.</em></h2>
+        <h2 id="about-title">TREINO COM<br>INTENÇÃO.<br><em>NA PRÁTICA.</em></h2>
         <p>Victor Cesar está na etapa final do bacharelado em Educação Física, com conclusão prevista para 17/12/2026. Ainda falta a defesa do TCC.</p>
         <p>Ao longo da formação, acumulou três anos de experiência em estágio. Esse período foi realizado durante a graduação e não é apresentado como três anos de atuação profissional como personal trainer.</p>
-        <p>Seu trabalho parte da ciência aplicada ao treinamento: entender quem está treinando e fazer escolhas com propósito, respeitando objetivos, necessidades e limitações individuais.</p>
+        <p>Seu trabalho começa por entender quem está treinando e fazer escolhas coerentes com os objetivos, as necessidades e as limitações de cada pessoa.</p>
         <div class="courses">
           <h3>FORMAÇÃO COMPLEMENTAR</h3>
           <ul>
@@ -71,25 +100,25 @@
             <li><strong>Curso GLUTELAB</strong><span>Dr. João Moura e Olympia Coach Fabio Chiodini</span></li>
           </ul>
         </div>
-        <a class="text-link" href="#metodo">CONHEÇA A ABORDAGEM <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#metodo">CONHEÇA A ABORDAGEM <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
       </div>
     </section>
 
     <section class="method section-light" id="metodo" aria-labelledby="method-title">
-      <div class="section-kicker"><span>03 — COMO O TRABALHO É PENSADO</span><span>MENOS MODA. MAIS PROPÓSITO.</span></div>
+      <div class="section-kicker"><span>03 — COMO O TRABALHO É PENSADO</span><span>PLANEJAMENTO QUE ACOMPANHA VOCÊ</span></div>
       <div class="method-heading"><h2 id="method-title">UM PLANO.<br><span>SEU CONTEXTO.</span></h2><p>Treinar bem não é repetir o que funciona para outra pessoa. É construir um caminho coerente com você.</p></div>
       <ol class="principles">
-        <li><span class="principle-number">01</span><div><h3>Ciência</h3><p>Decisões fundamentadas em evidências, não em tendências passageiras.</p></div><span class="principle-symbol" aria-hidden="true">✳</span></li>
-        <li><span class="principle-number">02</span><div><h3>Individualidade</h3><p>Objetivos, necessidades e limitações orientam o planejamento.</p></div><span class="principle-symbol" aria-hidden="true">◎</span></li>
-        <li><span class="principle-number">03</span><div><h3>Acompanhamento</h3><p>Orientação da execução, correções de movimento e ajustes.</p></div><span class="principle-symbol" aria-hidden="true">↗</span></li>
-        <li><span class="principle-number">04</span><div><h3>Progressão</h3><p>Atenção à qualidade, à intensidade e à evolução do treinamento.</p></div><span class="principle-symbol" aria-hidden="true">↑</span></li>
-        <li><span class="principle-number">05</span><div><h3>Saúde e autonomia</h3><p>Força, capacidade física e longevidade também fazem parte do caminho.</p></div><span class="principle-symbol" aria-hidden="true">＋</span></li>
+        <li><span class="principle-number">01</span><div><h3>Critério</h3><p>Decisões fundamentadas em evidências, não em tendências passageiras.</p></div><svg class="icon principle-symbol" aria-hidden="true"><use href="#icon-star"></use></svg></li>
+        <li><span class="principle-number">02</span><div><h3>Seu contexto</h3><p>Objetivos, necessidades e limitações orientam o planejamento.</p></div><svg class="icon principle-symbol" aria-hidden="true"><use href="#icon-settings-2"></use></svg></li>
+        <li><span class="principle-number">03</span><div><h3>Acompanhamento</h3><p>Orientação da execução, correções de movimento e ajustes.</p></div><svg class="icon principle-symbol" aria-hidden="true"><use href="#icon-message-circle"></use></svg></li>
+        <li><span class="principle-number">04</span><div><h3>Progressão</h3><p>Atenção à qualidade, à intensidade e à evolução do treinamento.</p></div><svg class="icon principle-symbol" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></li>
+        <li><span class="principle-number">05</span><div><h3>Saúde e autonomia</h3><p>Força, capacidade física e longevidade também fazem parte do caminho.</p></div><svg class="icon principle-symbol" aria-hidden="true"><use href="#icon-heart"></use></svg></li>
       </ol>
     </section>
 
     <section class="in-person section-red" id="presencial" aria-labelledby="in-person-title">
       <div class="section-kicker"><span>04 — NA PRÁTICA</span><span>ESTÂNCIA—SE</span></div>
-      <div class="in-person-content"><p class="eyebrow">ACOMPANHAMENTO PRESENCIAL</p><h2 id="in-person-title">ORIENTAÇÃO<br>DE PERTO.<br><span>NO SEU TREINO.</span></h2><p>O acompanhamento acontece presencialmente em Estância—SE. As sessões são realizadas na academia que você frequenta, após alinhamento com Victor e com o estabelecimento.</p><a class="button button-light" href="#contato">Converse com Victor <span aria-hidden="true">↗</span></a></div>
+      <div class="in-person-content"><p class="eyebrow">ACOMPANHAMENTO PRESENCIAL</p><h2 id="in-person-title">ORIENTAÇÃO<br>DE PERTO.<br><span>NO SEU TREINO.</span></h2><p>O acompanhamento acontece presencialmente em Estância—SE. As sessões são realizadas na academia que você frequenta, após alinhamento com Victor e com o estabelecimento.</p><a class="button button-light whatsapp-link" data-message="Olá, Victor! Quero saber como funciona o acompanhamento presencial em Estância-SE e se você atende na minha academia." href="#contato">Converse com Victor <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a></div>
       <div class="location-stamp" aria-hidden="true"><span>SE</span><i>ESTÂNCIA<br>SERGIPE</i></div>
     </section>
 
@@ -100,20 +129,20 @@
     <section class="faq section-light" id="faq" aria-labelledby="faq-title">
       <div class="section-kicker"><span>05 — DÚVIDAS</span><span>INFORMAÇÃO DIRETA</span></div>
       <div class="faq-layout"><h2 id="faq-title">PERGUNTAS<br><span>FREQUENTES.</span></h2><div class="faq-list">
-        <details><summary>Para quem é o acompanhamento?<span aria-hidden="true">＋</span></summary><p>Para quem já treina e quer evoluir e também para quem deseja começar com acompanhamento.</p></details>
-        <details><summary>Onde acontecem as sessões?<span aria-hidden="true">＋</span></summary><p>O acompanhamento é presencial em Estância—SE, na academia frequentada pelo aluno, após alinhamento com Victor e com o estabelecimento.</p></details>
-        <details><summary>Como consulto disponibilidade e valores?<span aria-hidden="true">＋</span></summary><p>Entre em contato diretamente com Victor pelo WhatsApp para consultar disponibilidade e valores.</p></details>
+        <details><summary>Para quem é o acompanhamento?<svg class="icon faq-toggle-icon" aria-hidden="true"><use href="#icon-plus"></use></svg></summary><p>Para quem já treina e quer evoluir e também para quem deseja começar com acompanhamento.</p></details>
+        <details><summary>Onde acontecem as sessões?<svg class="icon faq-toggle-icon" aria-hidden="true"><use href="#icon-plus"></use></svg></summary><p>O acompanhamento é presencial em Estância—SE, na academia frequentada pelo aluno, após alinhamento com Victor e com o estabelecimento.</p></details>
+        <details><summary>Como consulto disponibilidade e valores?<svg class="icon faq-toggle-icon" aria-hidden="true"><use href="#icon-plus"></use></svg></summary><p>Entre em contato diretamente com Victor pelo WhatsApp para consultar disponibilidade e valores.</p></details>
       </div></div>
     </section>
 
     <section class="final-cta section-dark" id="contato" aria-labelledby="contact-title">
       <p class="eyebrow">SEU PRÓXIMO PASSO COMEÇA COM UMA CONVERSA</p><h2 id="contact-title">VAMOS TREINAR<br><em>COM PROPÓSITO?</em></h2>
       <p>Consulte com Victor a disponibilidade e os valores do acompanhamento presencial em Estância—SE.</p>
-      <a class="button button-primary whatsapp-link is-disabled" href="#contato" aria-disabled="true">Consultar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+      <a class="button button-primary whatsapp-link" data-message="Olá, Victor! Quero dar o próximo passo e conversar sobre o acompanhamento presencial, disponibilidade e valores." href="#contato">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
       <span class="cta-orbit" aria-hidden="true">VC</span>
     </section>
   </main>
-  <footer class="site-footer"><a class="wordmark" href="#inicio">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a><span>ACOMPANHAMENTO PRESENCIAL · ESTÂNCIA—SE</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+  <footer class="site-footer"><a class="wordmark" href="#inicio">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a><span>ACOMPANHAMENTO PRESENCIAL · ESTÂNCIA—SE</span><a href="#inicio">VOLTAR AO TOPO <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a></footer>
   <div class="notice" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
