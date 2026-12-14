@@ -2,6 +2,10 @@
 
 Landing page estática para apresentar a proposta de acompanhamento presencial de treinamento em Estância—SE. Construída com HTML semântico, CSS e JavaScript puro, sem dependências externas.
 
+## Acesso online
+
+[Abrir a landing page publicada](https://dudu-airess6.github.io/victor-cesar-landing-page/)
+
 ## Estrutura
 
 - `index.html` — conteúdo, metadados, oito seções e sprite SVG local de ícones no padrão da landing da bicicletaria.
