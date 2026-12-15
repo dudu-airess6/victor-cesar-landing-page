@@ -13,9 +13,11 @@ const mobileMenu = document.querySelector("#mobile-navigation");
 const mobileMenuToggle = document.querySelector(".mobile-menu-toggle");
 const mobileMenuClose = document.querySelector(".mobile-menu-close");
 const mobileMenuLinks = mobileMenu.querySelectorAll("a");
-const observedSections = navLinks
-  .map((link) => document.querySelector(link.getAttribute("href")))
-  .filter(Boolean);
+const observedSections = [...new Set(
+  navLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean)
+)];
 
 const updateHeader = () => {
   if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);

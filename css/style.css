@@ -167,7 +167,7 @@ body.menu-open{overflow:hidden}
 .option-arrow{width:22px;height:22px;transition:transform .2s}
 .principle-symbol{width:20px;height:20px}
 .text-link .icon{width:14px;height:14px;margin-left:14px;color:var(--red)}
-.faq-toggle-icon{width:20px;height:20px;color:var(--red);transition:transform .2s}
+.faq-toggle-icon{display:block;width:20px;height:20px;flex:0 0 20px;color:var(--red);transform-box:fill-box;transform-origin:center;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 .faq details[open] .faq-toggle-icon{transform:rotate(45deg)}
 .mobile-menu nav .icon{color:var(--red)}
 .mobile-menu-close .icon{width:20px;height:20px}
@@ -205,3 +205,32 @@ body.menu-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
   .mobile-menu-toggle,.mobile-menu-close,.mobile-menu nav a,.mobile-menu nav a .icon,.mobile-menu-cta,.mobile-menu-cta .icon,.text-link .icon,.header-link .icon,.button,.button .icon{transition:none}
 }
+@media(max-width:760px){
+  .section-kicker{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:10px;font-size:clamp(7px,2.5vw,9px);line-height:1.4;letter-spacing:.09em}
+  .section-kicker span{min-width:0}
+  .section-label{display:flex;align-items:flex-start;gap:7px}
+  .section-number{flex:0 0 auto;color:var(--red)}
+  .section-label>span:last-child{width:auto;text-align:left}
+  .section-context{width:auto;text-align:right;color:#888;font-size:clamp(6.5px,2.1vw,8px);font-weight:normal;line-height:1.4;letter-spacing:.07em}
+  .in-person .section-context{color:#401010}
+  .location-stamp{
+    position:relative;
+    right:auto;
+    bottom:auto;
+    width:106px;
+    height:106px;
+    margin:28px 0 0 auto;
+    opacity:1;
+    border-color:rgba(0,0,0,.4);
+    transform:none;
+  }
+  .location-stamp span{font-size:40px}
+  .location-stamp i{font-size:8px;line-height:1.4;letter-spacing:.08em}
+}
+.faq summary{align-items:center;transition:color .2s ease}
+.faq summary:hover{color:var(--red)}
+.hero h1,.audience-title,.about h2,.method h2,.in-person h2,.faq h2,.final-cta h2{line-height:1.08}
+.section-label{display:inline-flex;align-items:baseline;gap:9px}
+.section-number{color:var(--red)}
+.section-context{font-weight:normal;opacity:.82}
+.in-person .section-number{color:#111}
