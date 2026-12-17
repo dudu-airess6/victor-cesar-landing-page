@@ -8,11 +8,11 @@ Landing page estática para apresentar o acompanhamento presencial em Estância�
 
 ## Estrutura
 
-- `index.html` — conteúdo, metadados, oito seções e sprite SVG local de ícones no padrão da landing da bicicletaria.
+- `index.html` — conteúdo, metadados de compartilhamento, favicon, nove seções e sprite SVG local de ícones.
 - `css/style.css` — identidade visual, layout mobile-first, estados de foco e responsividade.
 - `js/script.js` — menu lateral para celular, atalhos de navegação e links do WhatsApp com mensagens contextuais.
-- `assets/images/` — fotografias de Victor usadas na página.
-- A prévia social Open Graph usa `assets/images/victor-hero.jpg` como imagem de compartilhamento.
+- `assets/images/` — fotografias de Victor, arte de compartilhamento Open Graph e monograma VC para favicon.
+- `assets/images/og-victor.svg` — arquivo-fonte da arte Open Graph; exporte-o como `og-victor-vc.png` após editar.
 - `assets/fonts/` — reservado para fontes locais, se fornecidas. Os ícones são SVGs locais reutilizáveis e não exigem biblioteca externa.
 
 ## Executar localmente
