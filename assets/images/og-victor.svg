@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff3131"/>
+      <stop offset="1" stop-color="#ff914d"/>
+    </linearGradient>
+    <linearGradient id="photo-shade" x1="0" x2="1">
+      <stop offset="0" stop-color="#080808" stop-opacity=".38"/>
+      <stop offset=".42" stop-color="#080808" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#080808" stop-opacity=".22"/>
+    </linearGradient>
+    <clipPath id="photo-clip">
+      <rect x="700" width="500" height="630"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="#080808"/>
+  <g clip-path="url(#photo-clip)">
+    <image href="victor-hero.jpg" x="700" width="500" height="630" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="700" width="500" height="630" fill="url(#photo-shade)"/>
+  </g>
+  <rect x="700" width="1" height="630" fill="#ffffff" opacity=".18"/>
+  <rect x="72" y="72" width="5" height="486" rx="2.5" fill="url(#brand)"/>
+  <text x="108" y="112" fill="#f8f8f6" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="3">VICTOR CESAR<tspan fill="#ff4939">.</tspan></text>
+  <text x="108" y="188" fill="#ff914d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">TREINO COM PROPÓSITO</text>
+  <text x="101" y="312" fill="#f8f8f6" font-family="Impact, 'Arial Narrow', sans-serif" font-size="112" letter-spacing="-2">VICTOR</text>
+  <text x="101" y="420" fill="url(#brand)" font-family="Impact, 'Arial Narrow', sans-serif" font-size="112" letter-spacing="-2">CESAR.</text>
+  <path d="M108 456h68" stroke="url(#brand)" stroke-width="3"/>
+  <text x="108" y="501" fill="#f8f8f6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">PRESENCIAL EM ESTÂNCIA—SE</text>
+  <text x="108" y="535" fill="#b9b9b9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.5">CONSULTORIA ONLINE</text>
+</svg>
