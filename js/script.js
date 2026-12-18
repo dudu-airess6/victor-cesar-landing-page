@@ -13,9 +13,9 @@ const mobileMenu = document.querySelector("#mobile-navigation");
 const mobileMenuToggle = document.querySelector(".mobile-menu-toggle");
 const mobileMenuClose = document.querySelector(".mobile-menu-close");
 const mobileMenuLinks = mobileMenu.querySelectorAll("a");
+const contactSection = document.querySelector("#contato");
 const observedSections = [...new Set(
-  navLinks
-    .map((link) => document.querySelector(link.getAttribute("href")))
+  [...navLinks.map((link) => document.querySelector(link.getAttribute("href"))), contactSection]
     .filter(Boolean)
 )];
 
@@ -55,6 +55,11 @@ mobileMenuLinks.forEach((link) => {
 
 if ("IntersectionObserver" in window && observedSections.length) {
   const observer = new IntersectionObserver((entries) => {
+    if (entries.some((entry) => entry.target === contactSection && entry.isIntersecting)) {
+      navLinks.forEach((link) => link.classList.remove("is-active"));
+      return;
+    }
+
     const visible = entries
       .filter((entry) => entry.isIntersecting)
       .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];

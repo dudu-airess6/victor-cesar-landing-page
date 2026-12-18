@@ -24,7 +24,7 @@ Abra `index.html` no navegador. Para um servidor local, use a extensão Live Ser
 1. **WhatsApp:** o número internacional de Victor está configurado em `js/script.js`. Os botões passam mensagens pré-preenchidas diferentes conforme o ponto de entrada; confirme o texto e o número antes de publicar.
 2. **Fotos:** as fotos atuais estão em `assets/images/` e são usadas em `index.html` com texto alternativo, dimensões explícitas e carregamento otimizado para a imagem secundária. Confirme autorização de uso e mantenha os arquivos atualizados.
 3. **Sobre e credenciais:** a seção “Sobre” informa três anos de estágio durante a formação, sem tratar esse período como atuação profissional como personal trainer. A formação acadêmica e o CREF não são publicados enquanto não estiverem concluídos e confirmados. Os cursos informados estão publicados na seção “Sobre”.
-4. **Depoimentos:** a seção `#depoimentos` exibe dois relatos anônimos. O segundo foi editado para omitir idade e diagnóstico de saúde, preservando a mensagem sobre a experiência de treino.
+4. **Depoimentos:** a seção `#depoimentos` exibe três relatos anônimos. O segundo foi editado para omitir idade e diagnóstico de saúde, preservando a mensagem sobre a experiência de treino.
 5. Revise a copy conceitual com Victor e confirme todos os detalhes profissionais e operacionais antes de publicar. Não há preços, horários ou duração de sessão na página.
 
 ## Atualizar textos e estilo
@@ -44,7 +44,7 @@ Edite diretamente as seções em `index.html`. As cores, fontes, larguras e espa
 - Fotos reais de Victor com autorização e texto alternativo.
 - Revisão final da copy conceitual.
 - Inserir a formação acadêmica concluída e os dados confirmados do CREF quando Victor concluir o curso, defender o TCC e obtiver o registro.
-- Confirmar autorização para publicação dos depoimentos anônimos.
+- Confirmar autorização para publicação dos três depoimentos anônimos.
 - Confirmação de detalhes operacionais que se queira acrescentar.
 
 A página ainda precisa de revisão final das informações profissionais e operacionais antes da publicação.

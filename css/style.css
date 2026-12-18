@@ -229,9 +229,12 @@ body.menu-open{overflow:hidden}
 .faq summary{align-items:center;transition:color .2s ease}
 .faq summary:hover{color:var(--red)}
 .hero h1,.audience-title,.about h2,.method h2,.in-person h2,.faq h2,.final-cta h2{line-height:1.08}
+.method h2{color:var(--ink)}
 .section-label{display:inline-flex;align-items:baseline;gap:9px}
 .section-number{color:var(--red)}
 .section-context{font-weight:normal;opacity:.82}
+.section-light .section-label{color:var(--ink)}
+.section-light .section-context{color:#777;opacity:1}
 .modalities{padding:45px var(--gutter) 86px}
 .modalities .section-kicker{border-color:rgba(0,0,0,.3);color:#401010}
 .modalities .section-number{color:#111}
@@ -255,4 +258,33 @@ body.menu-open{overflow:hidden}
 .testimonial-card{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-width:0;margin:0;padding:26px 28px 22px;border:1px solid #dededb;border-top:2px solid var(--red);background:#fff}
 .testimonial-card blockquote{margin:0;color:#444;font-size:14px;line-height:1.8}
 .testimonial-card figcaption{color:#777;font-size:9px;font-weight:bold;letter-spacing:.13em}
+@media(min-width:1360px){.testimonial-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.testimonials{padding:58px var(--gutter) 72px}.testimonials h2{font-size:clamp(52px,12vw,82px);margin:44px 0 30px}.testimonial-grid{grid-template-columns:1fr;gap:14px}.testimonial-card{padding:22px 20px 18px}}
+@media(min-width:761px){.method{padding-top:64px}.method .section-kicker{padding-bottom:8px}.method-heading{grid-template-columns:minmax(0,1fr);gap:0}.method h2{margin:0 0 22px}.method-heading>p{max-width:520px;margin:0 0 32px}}
+.footer-brand-group{display:flex;flex-direction:column;gap:7px}
+.footer-brand-lockup{display:flex;align-items:center;gap:9px}
+.footer-brand-icon{display:block;width:36px;height:36px;flex:0 0 36px}
+.footer-brand-group>span{color:#888;font-size:8px;letter-spacing:.13em}
+.footer-contact-links{display:flex;align-items:center;gap:22px}
+.footer-contact-link{display:inline-flex;min-height:44px;align-items:center;gap:8px;color:#aaa;font-size:9px;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;transition:color .2s ease}
+.footer-contact-link .icon{width:16px;height:16px;color:var(--red);transition:transform .2s ease}
+.footer-contact-link:hover,.footer-contact-link:focus-visible{color:var(--paper)}
+.footer-contact-link:hover .icon,.footer-contact-link:focus-visible .icon{transform:translateY(-2px)}
+.hero-service-online::before{content:" • ";color:var(--red)}
+@media(max-width:760px){.hero-services .hero-service-line{display:flex;align-items:center}.hero-services .hero-service-online{display:flex;align-items:center;margin-top:5px}.hero-service-online::before{content:"";display:inline-block;width:7px;height:7px;flex:0 0 7px;margin-right:9px;border-radius:50%;background:#888}.site-footer{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding-top:22px;padding-bottom:18px}.footer-brand-group{align-items:center;gap:6px;text-align:center}.footer-brand-lockup{justify-content:center;gap:9px}.footer-brand-icon{width:32px;height:32px;flex-basis:32px}.footer-brand-group>span{text-align:center}.footer-contact-links{display:grid;grid-template-columns:1fr 1fr;gap:8px;border-top:1px solid #303030;border-bottom:1px solid #303030;padding:7px 0}.footer-contact-link{justify-content:center;min-height:46px}.footer-contact-link+ .footer-contact-link{border-left:1px solid #303030}.footer-top-link{justify-self:center;min-height:44px;padding:0 12px;color:#777;font-size:7px;letter-spacing:.1em;transition:color .2s ease}.footer-top-link .icon{color:#777;transition:transform .2s ease,color .2s ease}.footer-top-link:hover,.footer-top-link:focus-visible{color:#aaa}.footer-top-link:hover .icon,.footer-top-link:focus-visible .icon{color:var(--red);transform:translateY(-2px)}}
+.site-header>.wordmark{display:inline-flex;flex:0 0 auto;align-items:center;gap:9px;white-space:nowrap}
+.header-brand-icon{display:block;width:28px;height:28px;flex:0 0 28px}
+@media(max-width:760px){.site-header>.wordmark{gap:6px;font-size:13px}.header-brand-icon{width:22px;height:22px;flex-basis:22px}}
+.button,.header-link{border-radius:5px}
+.mobile-menu-toggle,.mobile-menu-close{border-radius:4px}
+@media(max-width:760px){.site-header .header-link{gap:5px;padding-inline:8px;font-size:8px;white-space:nowrap}.site-header .header-link .icon{width:14px;height:14px}}
+@media(max-width:760px){.site-header .header-link{display:none}}
+@media(min-width:761px) and (max-width:980px){.site-header .desktop-nav{display:none}.site-header .mobile-menu-toggle{display:grid;flex:0 0 auto}}
+.audience-title span,.method h2 span,.faq h2 span,.testimonials h2 span{color:#777}
+@media(max-width:380px){:root{--gutter:18px}.hero h1{font-size:clamp(46px,14.5vw,55px)}.audience-title,.method h2,.faq h2,.testimonials h2{font-size:clamp(44px,13vw,50px)}.modalities h2{font-size:clamp(48px,14vw,54px)}.hero-art{height:340px;margin-top:38px}.audience,.method,.faq,.testimonials{padding-top:48px;padding-bottom:60px}.about{padding-top:56px;padding-bottom:60px;gap:32px}.modalities{padding-top:32px;padding-bottom:60px}.modalities-heading{padding-top:32px}.testimonials h2{margin-top:38px;margin-bottom:26px}.final-cta{padding-top:60px;padding-bottom:64px}}
+@media(min-width:761px){.hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.hero-copy{max-width:760px}.hero h1{font-size:clamp(60px,6.8vw,96px)}}
+@media(min-width:761px) and (max-width:920px){.hero{min-height:auto;grid-template-columns:minmax(0,1fr);padding-top:60px;padding-bottom:92px}.hero h1{font-size:clamp(62px,8vw,84px);margin:30px 0}.hero-art{justify-self:center;width:min(66vw,390px);height:530px;margin-top:46px}}
+@media(max-width:760px){.final-cta h2{font-size:clamp(40px,10.5vw,56px)}}
+@media(min-width:761px) and (max-width:1359px){.testimonial-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 20px)/2);justify-self:center}}
+.site-footer .footer-top-link .icon{color:#777}
+.site-footer .footer-top-link:hover .icon,.site-footer .footer-top-link:focus-visible .icon{color:var(--red)}

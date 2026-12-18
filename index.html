@@ -29,6 +29,7 @@
     <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
     <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
     <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
     <symbol id="icon-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
     <symbol id="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
@@ -38,7 +39,7 @@
   </svg>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
-    <a class="wordmark" href="#inicio" aria-label="Victor Cesar, início">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a>
+    <a class="wordmark" href="#inicio" aria-label="Victor Cesar, início"><img class="header-brand-icon" src="assets/images/vc-monogram.svg" alt="" width="28" height="28">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a>
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="#sobre">Sobre</a><a href="#metodo">Método</a><a href="#acompanhamento">Acompanhamento</a><a href="#depoimentos">Depoimentos</a><a href="#faq">Dúvidas</a>
     </nav>
@@ -65,7 +66,7 @@
   <main id="conteudo">
     <section class="hero section-dark" id="inicio" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Presencial em Estância—SE <b>•</b> Consultoria online</p>
+        <p class="eyebrow hero-services"><span class="hero-service-line"><span class="live-dot" aria-hidden="true"></span>Presencial em Estância—SE</span><span class="hero-service-online">Consultoria online</span></p>
         <h1 id="hero-title">TREINO COM<br>PROPÓSITO.<br><span>EVOLUÇÃO COM</span><br><em>CIÊNCIA.</em></h1>
         <p class="hero-intro">Um plano construído a partir dos seus objetivos, da sua rotina e do seu ponto de partida.</p>
         <a class="button button-primary whatsapp-link" data-message="Olá, Victor! Encontrei seu site e gostaria de saber mais sobre o acompanhamento presencial e a consultoria online, incluindo disponibilidade e valores." href="#contato">Consultar disponibilidade <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
@@ -160,6 +161,10 @@
           <blockquote><p>A musculação tem sido uma grande aliada em minha vida, tanto para a mente quanto para o alívio das dores, ainda mais treinando com um excelente profissional ao meu lado. Victor César é nota mil, trabalha com dedicação e amor ao que faz.</p></blockquote>
           <figcaption>ALUNA · DEPOIMENTO ANÔNIMO</figcaption>
         </figure>
+        <figure class="testimonial-card">
+          <blockquote><p>Quando iniciei minhas atividades físicas, foi muito difícil estar em meio a tantos aparelhos e me sentir inseguro para executá-los. Quando comecei a ser instruído pelo Prof. Victor em aulas online, tudo mudou. Com o aplicativo, passei a ter instruções para realizar as atividades, controle de carga e acompanhamento do tempo diário. Recomendo muito!</p></blockquote>
+          <figcaption>ALUNO · DEPOIMENTO ANÔNIMO</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -180,7 +185,20 @@
       <span class="cta-orbit" aria-hidden="true">VC</span>
     </section>
   </main>
-  <footer class="site-footer"><a class="wordmark" href="#inicio">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a><span>PRESENCIAL · ESTÂNCIA—SE · ONLINE</span><a href="#inicio">VOLTAR AO TOPO <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a></footer>
+  <footer class="site-footer">
+    <div class="footer-brand-group">
+      <div class="footer-brand-lockup">
+        <img class="footer-brand-icon" src="assets/images/vc-monogram.svg" alt="" width="36" height="36" loading="lazy">
+        <a class="wordmark" href="#inicio">VICTOR <span>CESAR</span><i aria-hidden="true">.</i></a>
+      </div>
+      <span>PRESENCIAL · ESTÂNCIA—SE · ONLINE</span>
+    </div>
+    <nav class="footer-contact-links" aria-label="Formas de contato">
+      <a class="footer-contact-link whatsapp-link" data-message="Olá, Victor! Encontrei seu site e gostaria de conversar sobre o acompanhamento presencial ou a consultoria online." href="#contato"><svg class="icon" aria-hidden="true"><use href="#icon-message-circle"></use></svg> WhatsApp</a>
+      <a class="footer-contact-link" href="https://www.instagram.com/victorcesaredf/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg> Instagram</a>
+    </nav>
+    <a class="footer-top-link" href="#inicio">VOLTAR AO TOPO <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a>
+  </footer>
   <div class="notice" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
